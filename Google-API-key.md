@@ -6,4 +6,6 @@
 
 "Authorized JavaScript origins" näitab domeenid, mille alt on logimine lubatud (teie Aurelia äpi URL). "Authorized redirect URIs" määrab URL-id, kuhu peale logimist suunata. Aga kuna meil ei ole tavaline serveripõhine lahendus, vaid eraldi UI ja backend, siis me reaalselt "Authorized redirect URIs" väärtust ei kasuta. Kuna see on aga OAuth2 protokolli osa, tuleb see määrata. Seetõttu panemegi Aurelia UI URL-i.
 
-3. 
+3. Nüüd peaksite saama oma logimisnupuga sisse logida. Kui klikite nupul, avaneb popup, logite oma Google kontoga sisse ja popup sulgub ning konsooli tulevad mõned veateated (kuna me ei ole veel tegelenud autentimise korraldamisega).
+
+Nüüd jätakame auth code töötlemisega
