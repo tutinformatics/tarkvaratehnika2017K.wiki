@@ -13,4 +13,4 @@
 
 6. Käivitage Aurelia ja kontrollige, et programm töötab ja vigu ei ole.
 
-7. Nüüd looge sisselogimise/regamise nupp vastavalt [aurelia-auth näitele](https://github.com/paulvanbladel/aurelia-auth#provide-a-ui-for-a-login-signup-and-profile).
+7. Nüüd looge sisselogimise/regamise nupp vastavalt [aurelia-auth näitele](https://github.com/paulvanbladel/aurelia-auth#provide-a-ui-for-a-login-signup-and-profile). Mina tegin selle [nii](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/4c588337bb163c72ec726cefeb7f9234ff43bd88) NB! _url_ seadmine ridadel 13-16 pole vajalik, vt [parandust](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/c277dd522f6331165ad935e2a65bafd0437724d7)
