@@ -1,1 +1,1 @@
-Olles nüüd Google juures logimas käinud, saadab Google meile auth code. See ei ole veel päris key, mida hakkama kasutama suhtluses serveriga. See on ühekordne token, mille peame edastama backendile.
+Olles nüüd Google juures logimas käinud, saadab Google meile _auth code_'. See ei ole veel päris key, mida hakkama kasutama suhtluses serveriga. See on ühekordne token, mille peame edastama backendile.
