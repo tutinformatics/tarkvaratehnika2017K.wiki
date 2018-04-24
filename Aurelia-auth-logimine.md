@@ -3,6 +3,10 @@
 `cd path/to/aurelia`   
 `npm install aurelia-auth --save`
 
-2.  Muutke aurelia_project/aurelia.json faili ja lisage sinna dependences osasse aurelia-auth sõltuvus, samuti aurelia-auth poolt vajatav aurelia-http-client. Vajalikke muudatusi näete [siit commitist](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/956bdf29e50e4b03fd3d2020a359a209ab3f4fc8).
+2.  Muutke aurelia_project/aurelia.json faili ja lisage sinna dependencies osasse aurelia-auth sõltuvus, samuti aurelia-auth poolt vajatav aurelia-http-client. Vajalikke muudatusi näete [siit commitist](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/956bdf29e50e4b03fd3d2020a359a209ab3f4fc8).
 
-3. 
+3. Lisage esialgne src/authConfig.js nagu näha samast commitist. Märkate ilmselt, et seal on eraldi konfigutasioon localhost ja production keskkonna tarvis.
+
+4. src/main.js sees tuleb aurelia-auth plugin aktiveerida, et see oleks igal pool kättesaadav, ka samas commitis olemas
+
+5. Viimaks tuleb src/app.js ehk aurelia api peafailis aurelia-auth sisse tuua ja konfiguratsioon käivitada. Selleks importige fetchConfig, mis lisab teie äppi aktiivse konfiguratsiooni. [Näidisfail](https://github.com/tutinformatics/tarkvaratehnika2017K/blob/9763b29f89118d278e5b4bbc1cdfab6a2ae79d5d/adPortal/src/app.js)
