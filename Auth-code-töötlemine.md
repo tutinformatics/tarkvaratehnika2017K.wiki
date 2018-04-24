@@ -5,3 +5,7 @@ Olles nüüd Google juures logimas käinud, saadab Google meile _auth code_'. Se
 2. Backendis tuleks luua objekt, mille abil on mugav logimise infot vastu võtta. See peaks sisaldama samu väljasid, mille frontend meile edastab, neist tähtsaim on "code". Näiteks [selline objekt](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/79f7c7b1b4ba6f31677ac58b1e6e6e4abb41c2e2)
 
 3. Looge kontroller, mis võtab front-endi poolse päringu vastu. Soovitav on autentimisega seonduv panna eraldi paketti. [Näidiskontroller.](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/3b2889c8cdfc7b5d1030bf267ed8564929aa5ee8). Näites toodud kontroller võtab vastu päringu ja tagastab sealt sees debugimise mõttes client id. Kui nüüd front-end kaudu sisse logite, siis peaksite brauseri Network tabis nägema edukat päringut /auth/google teenuse vastu.
+
+4. Looge AuthService, et hallata autentimist backend poolele. [Näiteks nii](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/ca84dead0a3ec0d47e024a4d367479fa6e65c60a).
+
+5. 
