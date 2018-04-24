@@ -8,4 +8,4 @@ Olles nüüd Google juures logimas käinud, saadab Google meile _auth code_'. Se
 
 4. Looge AuthService, et hallata autentimist backend poolele. [Näiteks nii](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/ca84dead0a3ec0d47e024a4d367479fa6e65c60a).
 
-5. 
+5. Nüüd vajame tööriistu, et valideerida Googlelt saadud auth code. Selleks kasutame [Google API Client libraryt](https://developers.google.com/api-client-library/java/) ja kuivõrd me tahame frontendile tagastada tokeni, siis on meil vaja ka [web tokeni libraryt](https://github.com/jwtk/jjwt). [Commit.](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/67c624fb3246747231fc1a9e06b0a50fc51ba852)
