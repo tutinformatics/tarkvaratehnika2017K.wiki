@@ -9,4 +9,4 @@
 
 4. src/main.js sees tuleb aurelia-auth plugin aktiveerida, et see oleks igal pool kättesaadav, ka samas commitis olemas
 
-5. Viimaks tuleb src/app.js ehk aurelia api peafailis aurelia-auth sisse tuua ja konfiguratsioon käivitada. Selleks importige fetchConfig, mis lisab teie äppi aktiivse konfiguratsiooni. [Näidisfail](https://github.com/tutinformatics/tarkvaratehnika2017K/blob/9763b29f89118d278e5b4bbc1cdfab6a2ae79d5d/adPortal/src/app.js)
+5. Viimaks tuleb src/app.js ehk aurelia api peafailis aurelia-auth sisse tuua ja konfiguratsioon käivitada. Selleks importige fetchConfig, mis lisab teie äppi aktiivse konfiguratsiooni. [Näidisfail](https://github.com/tutinformatics/tarkvaratehnika2017K/blob/9763b29f89118d278e5b4bbc1cdfab6a2ae79d5d/adPortal/src/app.js). Konfiguratsiooni sisestate konstruktoris ja käivitate configureRouter meetodis - see teeb ka routerile autentimise info kättesaadavaks ja lubab hiljem nt menüüsid vastavalt sisselogimisele peita või mitte.
