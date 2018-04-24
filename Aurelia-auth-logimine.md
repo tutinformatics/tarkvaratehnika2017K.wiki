@@ -1,4 +1,4 @@
-Esiteks tehke endale selgeks [täpsed sammud](https://github.com/sahat/satellizer/#-login-with-oauth-20), mida on logimise saavutamiseks vaja. Kuivõrd kasutame OAuth 2 protokolli, siis siin on mõned nüansid, mida ma videos välja jätsin (nt Google ei tagasta meile kohta key'd, vaid auth code ja selle auth code vahetame siis enda serveris key vastu).
+Esiteks tehke endale selgeks [täpsed sammud](https://github.com/sahat/satellizer/#-login-with-oauth-20), mida on logimise saavutamiseks vaja. Kuivõrd kasutame OAuth 2 protokolli, siis siin on mõned nüansid, mida ma videos välja jätsin (nt Google ei tagasta meile kohe key'd, vaid auth code ja selle auth code vahetame siis enda serveris key vastu).
 
 1. Installeerige aurelia-auth (Aurelia juurkataloogis olles). See peaks teil muutma package.json faili 
 
