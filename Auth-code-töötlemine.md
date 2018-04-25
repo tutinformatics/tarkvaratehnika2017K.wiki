@@ -16,4 +16,4 @@ Olles nüüd Google juures logimas käinud, saadab Google meile _auth code_'. Se
 
 Nüüd peaks teil olema rakendus, kus saab UI kaudu sisse logida ning server suudab saadud access code vahetada kasutaja info vastu. Seega üks oluline pool on tehtud. Enne logimise säilitamise juurde asumist valideerime veel tokeni.
 
-8. 
+8. [Selle commiti](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/1acda01eaa2276c65066405bfd37ff6918179b59) ridadel 49-52 kontrollime, kas tegu on ehtsa Google poolt väljastatud tokeniga (või on pahalaste käpp vahel näiteks) ning ridadel 58-60 kontrollime, kas email, millega kasutaja sisse logib, on google poolt kinnitatud (see ei ole toimimiseks vajalik nõue, aga mõistlik).
