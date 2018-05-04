@@ -10,3 +10,5 @@ Kui te tahate rakenduses küsida mingit lisainfot enne täisõiguste andmist, on
 `private User addUserByEmail(String email) {`   
 
 3. [AuthService sees](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/97877736cca5c7f037370814112e5eaedfba65bd) küsime UserService käest e-posti järgi useri, edastame Useri ID TokenServicele ja tagastame valmis tokeni, kus ID sees on. Selle saavutamiseks seadsime AuthService sõltvusse UserService'st ja TokenServicest.
+
+4. Nüüd võiks veel kindlustada, et kasutajatel oleks [unikaalsed e-posti aadressid](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/ff323518851a3e671b5c30dd7e07d1ab0961a425)
