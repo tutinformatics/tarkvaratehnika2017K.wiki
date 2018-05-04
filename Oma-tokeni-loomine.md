@@ -15,4 +15,4 @@ Hetkel loome dünaamilise võtme, mis hävib iga käivitamise järel. Hiljem muu
 
 Edasi vaatame, kuidas need see kood eelnevaga ühendada.
 
-Kuidas siduda User'iga?
+[Järgmine: Kuidas siduda User'iga?](https://github.com/tutinformatics/tarkvaratehnika2017K/wiki/Kuidas-siduda-logimise-andmed-kasutajaga)
