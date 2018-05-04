@@ -20,4 +20,18 @@ Nüüd peaks teil olema rakendus, kus saab UI kaudu sisse logida ning server suu
 
 Siit edasi võiksime teoreetiliselt kasutada google poolt antud tokenit ka UI ja backend vahel, kuid mõistlik oleks siiski väljastada enda token UI ja backend suhtluseks. Kasvõi seepärast, et selle valideerimine on lihtsam ja kogu token on siis meie vastutada. Teiseks, kui tahame hiljem lisada teisi autentimise võimalusi (nt facebook, github, parool), siis läheb meil niikuinii oma tokenit vaja. Seega järgnevalt vaatame, kuidas luua oma token ja selle abil logimisstaatust UI ja backend vahel saata.
 
+Testimiseks käivitage logimine oma frontend rakendusest (jooksma peavad nii frontend kui backend) ja kontrollige, et järgnev programmikood:
+`			System.out.println(payload.getSubject());`
+			
+			`System.out.println(payload.get("name"));`
+			`System.out.println(payload.get("email"));`
+			`System.out.println(payload);`
+
+väljastab teie konsooli midagi sellist:
+
+`110441905046330510980`
+`Martin Rebane`
+`martin@tarkvaratehnika.ee`
+`{"at_hash":"Mtera0wX4gP ... jne`
+
 9. Nüüd oleme kasutaja Google abil tuvastanud. Enne kui jätkame oma tokeni väljastamise ja selle autentimisega, [korrastame](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/ff851317cb3689a5e7f46ef3664c3435142662c3) loodud meetodi - teeme koodi loetavaks, et edasistel kasutajatel oleks võimalik aru saada, mis toimub.
