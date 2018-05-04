@@ -4,6 +4,8 @@ Nüüd oleme valmis oma tokenit looma ja kasutajale väljastama. Meie plaan:
 * teenuses loome meetodi tokeni valideerimiseks
 Hetkel loome dünaamilise võtme, mis hävib iga käivitamise järel. Hiljem muudame selle staatiliseks, et Java rakenduse taaskäivitamine võtme kehtivust ei hävitaks.
 
+[Service ise  on selline](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/ea154a3033524b849c71957703cb800cdfe57554) - vaatame, mida see teeb:
+
 1. Loome võtme, mille abil tokeneid allkirjastada. See võti peab olema salajane, muidu saaks igaüks neid allkirjastada. Kuivõrd me hetkel genereerime selle jooksvalt, siis on OK! Realiseeritud meetodis generateSecretKeyToSignTokens():   
 `this.JWTS_KEY = MacProvider.generateKey(SignatureAlgorithm.HS256);`
 
