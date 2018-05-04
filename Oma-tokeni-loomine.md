@@ -14,3 +14,5 @@ Hetkel loome dünaamilise võtme, mis hävib iga käivitamise järel. Hiljem muu
 * ülejäänud read on loodetavasti iseennast seletavad - tokeni väljastamise aeg, aegumise aeg ja signeerimine.
 
 Edasi vaatame, kuidas need see kood eelnevaga ühendada.
+
+Kuidas siduda User'iga?
