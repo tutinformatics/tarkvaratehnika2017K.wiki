@@ -12,3 +12,5 @@ Kui te tahate rakenduses küsida mingit lisainfot enne täisõiguste andmist, on
 3. [AuthService sees](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/97877736cca5c7f037370814112e5eaedfba65bd) küsime UserService käest e-posti järgi useri, edastame Useri ID TokenServicele ja tagastame valmis tokeni, kus ID sees on. Selle saavutamiseks seadsime AuthService sõltvusse UserService'st ja TokenServicest.
 
 4. Nüüd võiks veel kindlustada, et kasutajatel oleks [unikaalsed e-posti aadressid](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/ff323518851a3e671b5c30dd7e07d1ab0961a425)
+
+5. Ja nüüd teeme veel koodis väikese muudatuse - Stringi asemel tagastame objekti, kus sees on "token" väli. AuthResponse sobib hästi nimeks. See garanteerib, et frontendi plugin (aurelia-auth või mõni muu) suudab tokeni automaatselt välja lugeda ja registreerida. [Commit.](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/fb9509a51977050cce94a1fd6fc09af53816b0af)
