@@ -16,3 +16,5 @@ Kui te tahate rakenduses küsida mingit lisainfot enne täisõiguste andmist, on
 5. Ja nüüd teeme veel koodis väikese muudatuse - Stringi asemel tagastame objekti, kus sees on "token" väli. AuthResponse sobib hästi nimeks. See garanteerib, et frontendi plugin (aurelia-auth või mõni muu) suudab tokeni automaatselt välja lugeda ja registreerida. [Commit.](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/fb9509a51977050cce94a1fd6fc09af53816b0af)
 
 6. Nii, ja testime! Kasutame aurelia-auth plugina meetodit isAuthenticated() et kontrollida, kas logimine õnnestus! [Commit](https://github.com/tutinformatics/tarkvaratehnika2017K/commit/11268e724b370afe4538e404117c976adcad63fa).
+
+Nüüd peaks lahendus olema nii kaugel, et saate Google abil sisse logida ja UI näitab teile, et olete sisse logitud. Mis veel? Ilmselt tahate sisselogitud kasutaja infot näha ka backendis? Aga vaatame, kuidas seda teha :)
